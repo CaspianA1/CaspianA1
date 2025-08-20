@@ -1,4 +1,4 @@
-Recent Bowdoin College grad. Currently building AGI at [magic.dev]https://magic.dev/.
+Recent Bowdoin College grad. Currently building AGI at [magic.dev](https://magic.dev/).
 \
 \
 Interested in computer graphics/game engine development, programming language design/implementation, and plenty more.
