@@ -4,7 +4,7 @@ Recent Bowdoin College grad. Currently building AGI at [magic.dev](https://magic
 Interested in computer graphics/game engine development, programming language design/implementation, and plenty more.
 \
 \
-Currently building a radio show dashboard for the DJs over at *[WBOR 91.1 FM](https://github.com/WBOR-91-1-FM/)*. Built with Rust and SDL2.
+Currently building a radio show dashboard for the DJs over at *[WBOR 91.1 FM](https://github.com/wbor-fm)*. Built with Rust and SDL2.
 
 I've spent a couple of years building a game as well, called *[Dungeon Dave](https://github.com/CaspianA1/dungeon_dave)*. This project is slightly on pause at the moment (for the sake of the dashboard), but I expect to return to it in the future.
 \
